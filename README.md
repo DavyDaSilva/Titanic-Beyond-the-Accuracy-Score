@@ -171,7 +171,7 @@ Esta é uma descoberta de análise de erros, não uma explicação causal nem um
 
 ### Interpretação do modelo
 
-![Importância por permutação mostrando a queda média da ROC-AUC no conjunto de teste após o embaralhamento das variáveis](04_feature_importance.png)
+![Importância por permutação mostrando a queda média da ROC-AUC no conjunto de teste após o embaralhamento das variáveis](images/04_feature_importance.png)
 
 A importância por permutação avalia quanto a ROC-AUC diminui quando uma variável de entrada é embaralhada. O modelo ajustado depende mais fortemente do sexo registrado, seguido da classe do passageiro.
 
