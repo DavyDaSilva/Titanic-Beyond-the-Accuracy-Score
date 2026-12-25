@@ -79,7 +79,7 @@ As verificações de validação confirmam que a variável-alvo binária está c
 
 ### Descobertas visuais
 
-![Quatro gráficos mostrando a sobrevivência observada por sexo, classe, tamanho da família registrada e idade, com contagens de passageiros](01_survival_patterns.png)
+![Quatro gráficos mostrando a sobrevivência observada por sexo, classe, tamanho da família registrada e idade, com contagens de passageiros](images/01_survival_patterns.png)
 
 **Três observações descritivas**
 
@@ -129,7 +129,7 @@ O Random Forest utiliza 300 árvores, profundidade máxima de 6 e tamanho mínim
 
 ### Resultados
 
-![Comparação de três modelos por validação cruzada apenas no treinamento, mostrando médias de ROC-AUC e acurácia com desvios-padrão entre partições](02_model_comparison.png)
+![Comparação de três modelos por validação cruzada apenas no treinamento, mostrando médias de ROC-AUC e acurácia com desvios-padrão entre partições](images/02_model_comparison.png)
 
 #### Validação cruzada apenas no treinamento
 
@@ -156,7 +156,7 @@ Os desvios-padrão entre as partições da validação cruzada são medidas desc
 
 **144 das 179 previsões estavam corretas.** No entanto, 28 sobreviventes reais foram classificados como não sobreviventes. O Brier score mede o erro das probabilidades previstas; sozinho, ele não estabelece que as probabilidades estejam calibradas.
 
-![Matriz de confusão, curva ROC e recall de sobreviventes por sexo registrado no conjunto de teste](03_model_diagnostics.png)
+![Matriz de confusão, curva ROC e recall de sobreviventes por sexo registrado no conjunto de teste](images/03_model_diagnostics.png)
 
 #### A limitação que a acurácia geral não mostra
 
