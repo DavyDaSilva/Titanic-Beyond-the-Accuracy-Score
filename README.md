@@ -1,4 +1,4 @@
-![Ilustração do navio Titanic contra o céu escuro do Atlântico](generated_image_1798155017_0.png)
+![Ilustração do navio Titanic contra o céu escuro do Atlântico](images/generated_image_1798155017_0.png)
 
 ### TITANIC — Além da Acurácia
 
